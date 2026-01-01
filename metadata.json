@@ -1,0 +1,5 @@
+{
+  "name": "Lingra",
+  "description": "A premium, minimalist language learning tool integrating Hindi, Tamil, and English with Gemini-powered dissection and Google Sheets synchronization.",
+  "requestFramePermissions": []
+}
